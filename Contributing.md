@@ -59,3 +59,18 @@ issue  →  assign yourself  →  branch m<N>/<topic>  →  small commits  →  
   engine or a human (ADR-0004).
 - **Engine purity.** `delphi.engine` imports only numpy and `delphi.kb.model`.
 - **Public repo.** Never commit keys, tokens, `.env` files or real personal data.
+
+## Working with your coding agent (Codex, Claude Code, …)
+
+You don't need to paste context. The agent reads `AGENTS.md` (Codex directly, Claude Code through
+`CLAUDE.md`) and rebuilds the state from GitHub itself: your assigned issues, your PRs, review
+comments and CI runs. Just say:
+
+- **continue**: fix review comments or failing checks first, then carry on with the current issue, then start the next assigned one;
+- **check the PR** / **check comments**: address every review comment, push, reply;
+- **check CI**: read the failing run, fix it locally, push. CI runs by itself on every PR push, so there's nothing to trigger;
+- **what's assigned to me**;
+- **deploy**: see [[Deploying]]. You can request a run; the owner approves it.
+
+Set-up once: the GitHub CLI logged in as you (`gh auth login`), and network access allowed for the
+agent (`gh`, `git`, `uv` need it). The wiki is for people; agents should rely on the repo.
