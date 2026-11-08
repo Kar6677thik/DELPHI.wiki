@@ -4,6 +4,7 @@
 - [[Architecture at a Glance|Architecture-at-a-Glance]]
 - [[Getting Started|Getting-Started]]
 - [[Contributing]]
+- [[Deploying]]
 - [[Roadmap]]
 - [[Meeting Notes|Meeting-Notes]]
 
